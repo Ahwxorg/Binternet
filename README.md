@@ -43,6 +43,7 @@
 | [binternet.privadency.com](https://binternet.privadency.com/) | no | no | 🇩🇪 DE |
 | [binternet.utilibre.org](https://binternet.utilibre.org/) | [yes](http://ued2jl2ahvngdegugysin2fa6malo6omyf33j5tpfgex47erv453wbad.onion/) | no | 🇩🇪 DE |
 | [binternet.notbig.business](https://binternet.notbig.business/) | no | no | 🇵🇱 PL |
+| [binternet.sudobaka.dev](https://binternet.sudobaka.dev/) | no | no | 🇮🇳 IN |
 <br>
 
 
